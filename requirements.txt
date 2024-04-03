@@ -5,3 +5,9 @@ matplotlib
 scikit-learn
 umap-learn[plot]
 pygwalker
+feature-engine
+hvplot
+plotly
+shap
+joblib
+catboost
