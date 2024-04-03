@@ -4,3 +4,4 @@ jupyterlab
 matplotlib
 scikit-learn
 umap-learn[plot]
+pygwalker
