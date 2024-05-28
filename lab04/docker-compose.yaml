@@ -1,0 +1,21 @@
+version: '3.9'
+
+services:
+  app:
+    build:
+      dockerfile: ./Dockerfile
+      context: ./
+    ports:
+      - 8501:8501
+    volumes:
+      - ../models:/models
+    entrypoint: [ "streamlit", "run", "app.py" ]
+  api:
+    build:
+      dockerfile: ./Dockerfile
+      context: ./
+    ports:
+      - 8502:8000
+    volumes:
+      - ../models:/models
+    entrypoint: [ "uvicorn", "api:app", "--host", "0.0.0.0" ]
