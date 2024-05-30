@@ -11,3 +11,10 @@ plotly
 shap
 joblib
 catboost
+hiplot
+dask-expr
+fastapi
+streamlit
+keras
+keras-cv
+torch
