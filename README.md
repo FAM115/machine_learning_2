@@ -25,9 +25,12 @@ The lab consist of three main parts:
 - Productionizing Machine Learning Models
 
 ### lab03: Sa. 2024-04-13, 11:30-18:30 (virtual)
-Project 1
+- Pipelines and GridSearchCV
+- Interpreting Machine Learning Models
+- Project 1
 
 ### lab04: Sa. 2024-04-20, 08:45-16:30 (virtual)
+- Productionizing Machine Learning Models
 - Deep Learning
 - Tools (Optimizers, Layers, Losses, Metrics...)
 
@@ -36,12 +39,10 @@ Project 1
 - Transfer Learning
 
 ### lab06: Sa. 2024-06-15, 08:45-16:30
-- Natural language processing
-- ChatGPT and its siblings
-- Stable diffusion
+- tbd
 
 ### lab07: Fr, 2024-06-28, 14:00-20:00
-Building a code brain
+- tbd
 
 ### lab08: Sa. 2024-06-24, 08:45-16:30
-Project 2
+- tbd
