@@ -9,7 +9,7 @@ services:
       - 8501:8501
     volumes:
       - ../models:/models
-    entrypoint: [ "streamlit", "run", "app.py" ]
+    entrypoint: [ "streamlit", "run", "app_sync.py" ]
   api:
     build:
       dockerfile: ./Dockerfile
@@ -18,4 +18,4 @@ services:
       - 8502:8000
     volumes:
       - ../models:/models
-    entrypoint: [ "uvicorn", "api:app", "--host", "0.0.0.0" ]
+    entrypoint: [ "uvicorn", "api_sync:app", "--host", "0.0.0.0" ]
