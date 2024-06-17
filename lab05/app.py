@@ -1,17 +1,15 @@
 import keras
 import numpy as np
 import streamlit as st
-import tensorflow as tf
 from PIL import Image
 
 st.title("Cats vs Dogs Classification Example")
 
 
 def process_image(image, IMG_WIDTH=224, IMG_HEIGHT=224):
-    img = tf.convert_to_tensor(np.array(image))
-    img = tf.image.resize_with_pad(img, IMG_WIDTH, IMG_HEIGHT)
-    img = tf.cast(img, tf.int16)
-    return tf.expand_dims(img, 0)
+    img = np.array(image.convert("RGB").resize((IMG_HEIGHT, IMG_WIDTH)))
+    img = img / 127.5 - 1
+    return np.expand_dims(img, 0)
 
 
 def predict(model, img):
