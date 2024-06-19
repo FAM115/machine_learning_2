@@ -20,3 +20,6 @@ keras-cv
 torch
 pigeon-jupyter
 datasets
+pydot
+diffusers
+accelerate
