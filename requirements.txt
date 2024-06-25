@@ -23,3 +23,9 @@ datasets
 pydot
 diffusers
 accelerate
+sentence-transformers
+openai
+chromadb
+langchain-text-splitters
+tiktoken
+python-dotenv
