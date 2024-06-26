@@ -29,3 +29,8 @@ chromadb
 langchain-text-splitters
 tiktoken
 python-dotenv
+fasttext
+hdbscan
+sentencepiece
+sentence-transformers
+einops
