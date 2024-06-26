@@ -1,0 +1,8 @@
+keras
+torch
+pillow
+flask
+numpy
+eventlet
+python-socketio==2.0.0
+python-engineio==2.2.0
