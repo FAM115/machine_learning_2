@@ -1,16 +1,16 @@
-# Project: behavioral cloning for a self-driving car
+# Project: Behavioral Cloning for a self-driving car
 
-![alt](./img/sdc.png)
+![alt](../static/sdc.png)
 
 ## Description
-In this project you are asked to teach a car how to drive all by itself. For this we are going to use a simulated environment. 
+In this project you are asked to teach a car how to drive all by itself. For this we are going to use a simulated environment.
 
 In order to teach our car how to drive we are going to use a technique called **behavioral cloning**. For this you are going to collect data on how a human (e.g. you) is driving the car in the simulator. With this data you can then train a machine learning model.
 
 ## Your job
 
 * Use the simulator to collect data of good human driving behavior (as described below)
-* Develop a model which predicts the steering angle of the car given the center camera image (we will set the throttle to a constant for the moment). If you are adventurous you can also try to predict the throttle. However you then have to also adapt the `drive.py` file which you need for testing your model  
+* Develop a model which predicts the steering angle of the car given the center camera image (we will set the throttle to a constant for the moment). If you are adventurous you can also try to predict the throttle. However you then have to also adapt the `drive.py` file which you need for testing your model
 * After training your model with tensorflow.keras you should save it to a h5-file as described in our sessions (input of the network should be a single camera image and output the steering angle)
 * Use the model to drive the vehicle autonomously around the first track in the simulator (see section about `drive.py` below on how to do this). The vehicle should remain on the road for an entire loop around the track.
 * Write a short presentation which describes your solution (ideally with a short video of your car driving, see e.g. below)
@@ -25,7 +25,7 @@ The simulator we are going to use was built by [Udacity](https://www.udacity.com
 
 Once you unzipped the simulator you should be able to start it and be greeted by the following screen
 
-![alt](./img/sim_1.png)
+![alt](../static/sim_1.png)
 
 The simulator comes with two modes:
 
@@ -34,7 +34,7 @@ The simulator comes with two modes:
 
 You can also select from two different tracks. Once click on TRAINING MODE oder AUTONOMOUS MODE you should see a screen similar to this one:
 
-![alt](./img/sim_2.png)
+![alt](../static/sim_2.png)
 
 Our simulator car comes equipped with three cameras at the front of the car.
 
@@ -64,17 +64,17 @@ The subfolder `IMG` contains the camera snapshots from above. These should look 
 
 <div style="float:left; margin-right:10px">
 <p>Left camera</p>
-<img src="./img/left_1.jpg" width="200">
+<img src="../static/left_1.jpg" width="200">
 </div>
 
 <div style="float:left; margin-right:10px">
 <p>Center camera</p>
-<img src="./img/center_1.jpg" width="200">
+<img src="../static/center_1.jpg" width="200">
 </div>
 
 <div>
 <p>Right camera</p>
-<img src="./img/right_1.jpg" width="200">
+<img src="../static/right_1.jpg" width="200">
 </div>
 
 The left/right camera has thereby an angle if -/+ 0.2 to the center camera.
@@ -86,7 +86,7 @@ You can test your model as follows:
 * Start the simulator in AUTONOMOUS MODE
 * Use the python script `drive.py` as described below
 
-### drive.py 
+### drive.py
 Usage of drive.py requires you have saved the trained model as an h5 file, i.e. model.h5. Once the model has been saved, it can be used with drive.py using this command:
 ```
 python drive.py model.h5
@@ -135,4 +135,4 @@ Will run the video at 48 FPS. The default FPS is 60.
 * Which loss function is appropriate for a regression problem?
 * If have no idea for an appropriate archicture, maybe you can try this one developed by Nvidia
 
-<img src="./img/nvidia.png">
+<img src="../static/nvidia.png">
