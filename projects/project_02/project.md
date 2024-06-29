@@ -1,6 +1,6 @@
 # Project: Behavioral Cloning for a self-driving car
 
-![alt](../static/sdc.png)
+![alt](../../static/sdc.png)
 
 ## Description
 In this project you are asked to teach a car how to drive all by itself. For this we are going to use a simulated environment.
@@ -25,7 +25,7 @@ The simulator we are going to use was built by [Udacity](https://www.udacity.com
 
 Once you unzipped the simulator you should be able to start it and be greeted by the following screen
 
-![alt](../static/sim_1.png)
+![alt](../../static/sim_1.png)
 
 The simulator comes with two modes:
 
@@ -34,7 +34,7 @@ The simulator comes with two modes:
 
 You can also select from two different tracks. Once click on TRAINING MODE oder AUTONOMOUS MODE you should see a screen similar to this one:
 
-![alt](../static/sim_2.png)
+![alt](../../static/sim_2.png)
 
 Our simulator car comes equipped with three cameras at the front of the car.
 
@@ -64,17 +64,17 @@ The subfolder `IMG` contains the camera snapshots from above. These should look 
 
 <div style="float:left; margin-right:10px">
 <p>Left camera</p>
-<img src="../static/left_1.jpg" width="200">
+<img src="../../static/left_1.jpg" width="200">
 </div>
 
 <div style="float:left; margin-right:10px">
 <p>Center camera</p>
-<img src="../static/center_1.jpg" width="200">
+<img src="../../static/center_1.jpg" width="200">
 </div>
 
 <div>
 <p>Right camera</p>
-<img src="../static/right_1.jpg" width="200">
+<img src="../../static/right_1.jpg" width="200">
 </div>
 
 The left/right camera has thereby an angle if -/+ 0.2 to the center camera.
@@ -135,4 +135,4 @@ Will run the video at 48 FPS. The default FPS is 60.
 * Which loss function is appropriate for a regression problem?
 * If have no idea for an appropriate archicture, maybe you can try this one developed by Nvidia
 
-<img src="../static/nvidia.png">
+<img src="../../static/nvidia.png">

@@ -1,6 +1,6 @@
 # Project: Wikipedia QA-Chatbot
 
-![alt](../static/chatbot.jpg)
+![alt](../../static/chatbot.jpg)
 
 ## Description
 In this project you should implement a chatbot which is able to answer questions based on information from Wikipedia. You can do this either in a notebook or in a small streamlit app.
