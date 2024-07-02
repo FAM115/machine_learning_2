@@ -34,3 +34,6 @@ hdbscan
 sentencepiece
 sentence-transformers
 einops
+chromadb
+ollama
+wikipedia-api
