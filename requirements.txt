@@ -36,4 +36,6 @@ sentence-transformers
 einops
 chromadb
 ollama
+llama-cpp-python
 wikipedia-api
+guidance
