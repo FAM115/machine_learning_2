@@ -193,3 +193,4 @@ cython_debug/
 # End of https://www.toptal.com/developers/gitignore/api/python,jupyternotebooks,visualstudiocode
 
 *.gguf
+.webui_secret_key
